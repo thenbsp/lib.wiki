@@ -1,1 +1,1 @@
-Welcome to the lib wiki!
+微信 HTML5 开发规范
