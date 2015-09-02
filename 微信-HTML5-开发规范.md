@@ -4,7 +4,7 @@
 
 * 使用有意义的名称，避免使用毫无意义名称比如：asdf
 * 使用全小写的英文（可包含下划线），例如：myapp、myapp_v2、myapp_test
-* 使用和公司、项目、功能相关的命名，例如：funxshop、biaozhun、biaozhun_mobile
+* 使用和公司、项目、功能相关的命名，例如：funxshop、biaozhun
 
 ## 目录结构约定
 
