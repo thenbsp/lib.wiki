@@ -91,6 +91,12 @@ $asset = new Asset('http://name.b0.upaiyun.com/example/');
 
 ## 开放 CDN 托管平台
 
+引入开放 CDN 直接使用绝对地址，不需要使用 Asset ，示例：
+
+```html
+<script src="http://apps.bdimg.com/libs/jquery/2.1.4/jquery.js"></script>
+```
+
 一些常用的库请使用开放 CDN 平台，比如 jQuery、Zepto、Bootstrap 等，下面列出来常用的 CDN 托管平台：
 
 * http://cdn.code.baidu.com/
