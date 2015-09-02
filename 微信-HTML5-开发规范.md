@@ -5,10 +5,11 @@
 * 使用有意义的名称，避免使用毫无意义名称比如：asdf
 * 使用全小写的英文（可包含下划线），例如：myapp、myapp_v2、myapp_test
 * 使用和公司、项目、功能相关的命名，例如：funxshop、biaozhun
+* 使用尽可能短的名称
 
-## 目录结构约定
+## 目录结构
 
-命名约定可以使项目更便于理解，尤其是在多人协作的时候，因此，请严格按照下面的目录名称存放资源文件。假设我们现在开发一个名为 example 的 HTML5 应用，目录结构应：
+目录结构命名约定可以使项目更易于理解（尤其是在其它人接管项目时），因此，请严格按照下面的目录名称存放文件。假设我们现在开发一个名为 example 的 HTML5 应用，目录结构应为：
 
 ```css
 /example/sounds       /** 声音文件 */
@@ -21,9 +22,9 @@
 /example/index.php    /** 使用 .php 文件，避免使用 .html */
 ```
 
-## 使用资源管理
+## 资源管理
 
-使用资源管理器管理静态文件的意义在于在随意切换静态资源的引用方式，这样使得开发、调试和发布应用不在受 CDN 缓存的限制，使用资源管理器之前，先引入文件 Asset.php：
+使用资源管理器管理静态文件的意义在于随意切换静态资源的引用方式，这样使得开发、调试和发布应用不在受 CDN 缓存的限制，使用资源管理器之前，先引入文件 Asset.php (BETA)：
 
 代码地址：https://github.com/thenbsp/lib/blob/master/Asset.php
 
@@ -59,7 +60,7 @@ $asset->setVersion('v2', 'version');
 var_dump($asset->getUrl('js/common.js'));
 ```
 
-这是一个实际场景中的示例：
+一个实际场景中的示例：
 
 ```html
 // /example/index.php
@@ -91,7 +92,7 @@ $asset = new Asset('http://name.b0.upaiyun.com/example/');
 
 ## 开放 CDN 托管平台
 
-引入开放 CDN 直接使用绝对地址，不需要使用 Asset ，示例：
+引入开放 CDN 直接使用绝对地址，**不需要使用 Asset 管理器**，示例：
 
 ```html
 <script src="http://apps.bdimg.com/libs/jquery/2.1.4/jquery.js"></script>
