@@ -107,7 +107,7 @@ $asset = new Asset('http://name.b0.upaiyun.com/example/');
 
 项目正式上线前，将所有静态文件（CSS、Javascript、图像）等文件压缩、优化上传至 CDN，再使用 Asset 管理器调用 CDN 中的静态文件以提高访问速度！
 
-JS、CSS、图像优化平台
+一些常用的 JS、CSS、图像优化平台
 
 * http://zhitu.isux.us/
 * https://tinypng.com/
