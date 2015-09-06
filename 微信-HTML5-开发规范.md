@@ -12,8 +12,8 @@
 目录结构命名约定可以使项目更易于理解（尤其是在其它人接管项目时），因此，请严格按照下面的目录名称存放文件。假设我们现在开发一个名为 example 的 HTML5 应用，目录结构应为：
 
 ```css
-/example/sounds       /** 声音文件 */
-/example/fonts        /** 字体文件 */
+/example/audio        /** 音频文件 */
+/example/font         /** 字体文件 */
 /example/css          /** CSS 文件 */
 /example/img          /** 图像文件 */
 /example/js           /** Javascript 文件 */
