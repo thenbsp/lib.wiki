@@ -118,7 +118,7 @@ $asset = new Asset('http://name.b0.upaiyun.com/example/');
 <script src="http://sdk.talkingdata.com/app/h5/v1?appid={APPID}&vn={example}"></script>
 ```
 
-APPID 需要从官网获取，example 为项目名称。
+``APPID`` 需要从官网获取，``example`` 为项目名称。
 
 一些常用的 JS、CSS、图像优化平台
 
