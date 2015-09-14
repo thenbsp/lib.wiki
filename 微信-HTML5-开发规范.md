@@ -108,11 +108,11 @@ $asset = new Asset('http://name.b0.upaiyun.com/example/');
 
 项目正式上线前需要注意改下工作：
 
-一、将所有静态文件（CSS、Javascript、图像）等文件压缩、优化上传至 CDN！
+**一、将所有静态文件（CSS、Javascript、图像）等文件压缩、优化上传至 CDN！**
 
 使用 Asset 管理器调用 CDN 中的静态文件，以尽可能提高访问速度。
 
-二、添加统计代码！
+**二、添加统计代码！**
 
 <script src="http://sdk.talkingdata.com/app/h5/v1?appid={APPID}&vn={example}"></script>
 
